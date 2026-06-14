@@ -1,5 +1,5 @@
 beautifulsoup4==4.15.0
-pandas==3.0.3
+pandas>=2.2.0,<3.0.0
 plotly==6.8.0
 Requests==2.34.2
 streamlit==1.50.0
